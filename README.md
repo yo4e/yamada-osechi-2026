@@ -1,12 +1,12 @@
-# Yamada Family Osechi 2026
+# Yamada Family Osechi 2027
 
 Three black lacquer boxes, opened side by side for the Japanese New Year. This 3D model preserves how the Yamada family arranged the dishes, down to the bamboo picks across the fish cakes and the snow peas laid over the lotus root.
 
-**[Explore in 3D](https://yo4e.github.io/yamada-osechi-2026/)** · **[Download the GLB (19.3 MB)](https://github.com/yo4e/yamada-osechi-2026/raw/refs/heads/main/yamada-osechi-2026.glb)** · [View from above](overhead.jpg)
+**[Explore in 3D](https://yo4e.github.io/yamada-osechi-2027/)** · **[Download the GLB (19.3 MB)](https://github.com/yo4e/yamada-osechi-2027/raw/refs/heads/main/yamada-osechi-2027.glb)** · [View from above](overhead.jpg)
 
-[![An angled render of three open black boxes with gold fans, pink and white fish cakes, rolled egg, and carved vegetables](preview.jpg)](https://yo4e.github.io/yamada-osechi-2026/)
+[![An angled render of three open black boxes with gold fans, pink and white fish cakes, rolled egg, and carved vegetables](preview.jpg)](https://yo4e.github.io/yamada-osechi-2027/)
 
-The family chose **2026** for the title. The three reference photographs and the short video were captured on **January 1, 2027**.
+The three reference photographs and the short video were captured on **January 1, 2027**.
 
 ## Explore the boxes
 
@@ -22,7 +22,7 @@ Dish names describe what the food looks like. Some identifications and the numbe
 
 ## Use the model
 
-1. Download [yamada-osechi-2026.glb](https://github.com/yo4e/yamada-osechi-2026/raw/refs/heads/main/yamada-osechi-2026.glb). The file includes all geometry, materials and textures.
+1. Download [yamada-osechi-2027.glb](https://github.com/yo4e/yamada-osechi-2027/raw/refs/heads/main/yamada-osechi-2027.glb). The file includes all geometry, materials and textures.
 2. In Blender, choose **File → Import → glTF 2.0** and select the GLB. Switch to **Material Preview** or **Rendered** to see the textures. Other glTF 2.0 viewers can open the same file.
 3. Expand the three top-level nodes in the Outliner. Move a whole box, a dish group or an individual mesh. Keep the UVs and vertex colors when exporting to another format.
 
