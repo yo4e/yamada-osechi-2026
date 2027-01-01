@@ -2,9 +2,11 @@
 
 **An open 3D model of a real Japanese New Year's meal.** Three lacquered food boxes, prepared and arranged by the Yamada family on January 1, 2027, reconstructed as an editable glTF scene.
 
-[Explore in 3D](https://yo4e.github.io/yamada-osechi-2027/) · [Download the GLB (23.4 MB)](https://github.com/yo4e/yamada-osechi-2027/raw/refs/heads/main/yamada-osechi-2027.glb) · [View from above](overhead.jpg)
+[Explore in 3D](https://yo4e.github.io/yamada-osechi-2027/) · [Download the GLB (23.4 MB)](https://github.com/yo4e/yamada-osechi-2027/raw/refs/heads/main/yamada-osechi-2027.glb) · [Model from above](overhead.jpg) · [Reference photograph](reference/osechi-2027-overhead-photo.jpg)
 
 [![Three black lacquer boxes of Japanese New Year's food, decorated with golden fans](preview.jpg)](https://yo4e.github.io/yamada-osechi-2027/)
+
+The family has also permitted publication of [one original overhead photograph](reference/osechi-2027-overhead-photo.jpg) for comparison with the model. Identifying camera metadata has been omitted; the image pixels are unchanged.
 
 ## What is osechi?
 
@@ -56,6 +58,7 @@ The final version refines individual herring roe and candied fish, thin sliced l
 - `yamada-osechi-2027.glb` — reusable model
 - `index.html` — interactive viewer
 - `preview.jpg`, `overhead.jpg` — renders of the model
+- `reference/osechi-2027-overhead-photo.jpg` — the one approved original reference photograph
 - `docs/MODEL-NOTES.md` — detailed reconstruction notes
 - `LICENSE` — MIT license
 
@@ -63,4 +66,4 @@ The final version refines individual herring roe and candied fish, thin sliced l
 
 The [MIT License](LICENSE) covers the GLB (geometry, materials and embedded textures), rendered previews, original viewer code and documentation in this repository. You may adapt and redistribute them, including commercially, subject to the license notice requirements.
 
-The original photographs, video and audio are private and are not distributed or licensed in this repository. The separately loaded viewer library has its [own license](https://github.com/google/model-viewer/blob/master/LICENSE).
+The one approved reference photograph is included with the family's permission for comparison. The MIT grant above covers the 3D model and its rendered previews, viewer code and documentation, not the original reference photograph. All other original photographs, video and audio remain private and are not distributed or licensed here. The separately loaded viewer library has its [own license](https://github.com/google/model-viewer/blob/master/LICENSE).
