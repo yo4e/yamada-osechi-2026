@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f5ec">
+<meta name="description" content="Explore the Yamada family's New Year meal in three dimensions. Orbit the three boxes, look down at the arrangement, or download the MIT-licensed GLB.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23aa3725'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23f8f5ec'/%3E%3C/svg%3E">
+<title>Yamada Family Osechi 2026</title>
+<style>
+:root{color-scheme:light;--paper:#f8f5ec;--ink:#252820;--muted:#615d54;--red:#aa3725;--line:#d8d2c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:normal 16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(94%,1500px);margin:auto;padding:clamp(20px,4vh,56px) 0 32px}
+header,footer,.toolbar,.actions,.mark,.links,.download,.views{display:flex;align-items:center}
+header,footer,.toolbar{justify-content:space-between;gap:20px}
+.mark,.links,.actions{gap:16px}
+.mark{font:500 16px/1.35 "Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.13em}
+.flower{width:34px;height:34px;color:var(--red);flex:none}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--red)}
+.download{gap:10px;background:var(--red);color:white;text-decoration:none;padding:12px 21px;border-radius:28px;font-size:14px;font-weight:600}
+.download:hover{background:#842619;color:white}
+h1{font:400 clamp(2.2rem,5vw,5.2rem)/1.06 Georgia,"Times New Roman",serif;letter-spacing:-.048em;margin:clamp(25px,4vh,48px) 0 20px;text-wrap:balance}
+h1 span{color:var(--red);font-style:italic}
+.stage{position:relative;isolation:isolate;overflow:hidden;background:#eee9dd;border:1px solid var(--line);border-radius:6px}
+model-viewer{display:block;width:100%;height:clamp(300px,53vh,740px);--progress-bar-color:var(--red);--progress-bar-height:3px;--poster-color:transparent;touch-action:pan-y}
+.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:-1}
+.live .poster{visibility:hidden}
+.toolbar{padding:16px 0 25px}
+.views{background:#e8e3d7;padding:4px;border-radius:30px;gap:2px}
+button{appearance:none;cursor:pointer;border:0;border-radius:24px;padding:10px 19px;font-family:inherit;font-size:14px;line-height:1.4;font-weight:600;color:var(--ink);background:none;min-height:40px}
+button:hover{background:#f5f0e5}
+button[aria-pressed=true]{background:var(--ink);color:white}
+button:disabled{cursor:default;opacity:.55}
+:focus-visible{outline:3px solid #1d6e7f;outline-offset:4px}
+p{margin:0}
+.hint,footer,.links{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-top:19px;flex-wrap:wrap}
+.links{gap:22px}
+@media(max-width:720px){
+main{width:92%;padding-top:20px}
+.mark{font-size:14px;letter-spacing:.045em;gap:7px}
+.flower{width:25px;height:25px}
+.download{font-size:13px;padding:11px 14px;gap:6px}
+header{gap:6px}
+model-viewer{height:clamp(235px,43svh,440px)}
+.toolbar{flex-direction:column;gap:12px;text-align:center;padding-bottom:20px}
+footer{gap:12px}
+.hint,footer,.links{font-size:13px}
+h1{font-size:clamp(2.15rem,8.5vw,3.6rem)}
+}
+@media(max-width:360px){.flower,.download svg{display:none}.mark{font-size:13px}}
+@media(max-width:1020px){.toolbar{flex-direction:column;gap:12px;text-align:center}}
+@media(max-width:600px){.views{width:100%;justify-content:space-between}.views button{font-size:13px;flex:1;padding:8px 5px;white-space:nowrap}model-viewer{height:clamp(252px,75vw,380px)}}
+@media(max-width:375px){.views button{font-size:12px;padding:8px 3px}}
+</style>
+<noscript><style>.toolbar{display:none}noscript p{padding:18px 0}</style></noscript>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.1.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+<main>
+<header>
+<div class="mark" lang="ja">
+<svg class="flower" viewBox="-22 -22 44 44" aria-hidden="true" fill="currentColor"><circle cy="-11" r="9"/><circle cy="-11" r="9" transform="rotate(72)"/><circle cy="-11" r="9" transform="rotate(144)"/><circle cy="-11" r="9" transform="rotate(216)"/><circle cy="-11" r="9" transform="rotate(288)"/><circle r="6" fill="#f8f5ec"/><circle r="3" fill="#b59049"/></svg>
+山田家のおせち2026</div>
+<a class="download" href="./yamada-osechi-2026.glb" download><svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Download GLB</a>
+</header>
+<h1>Yamada Family Osechi <span>2026</span></h1>
+<div class="stage">
+<img class="poster" src="./preview.jpg" alt="Three black lacquer boxes filled with Japanese New Year dishes, arranged side by side.">
+<model-viewer id="meal" src="./yamada-osechi-2026.glb" alt="Three-dimensional reconstruction of the Yamada family’s three osechi boxes" loading="eager" camera-controls camera-orbit="-9deg 42deg 100%" min-camera-orbit="auto 0deg 8%" max-camera-orbit="auto 180deg 250%" field-of-view="20deg" interaction-prompt="none" shadow-intensity="0.85" shadow-softness="0.9" exposure="1" environment-image="neutral" touch-action="pan-y"></model-viewer>
+</div>
+<div class="toolbar">
+<div role="group" aria-label="Camera views" class="views">
+<button type="button" data-orbit="-9deg 42deg 100%" aria-pressed="true" disabled>Angled</button>
+<button type="button" data-orbit="0deg 0deg 100%" aria-pressed="false" disabled>Top</button>
+<button type="button" data-orbit="-6deg 32deg" data-x="-0.1941" aria-pressed="false" disabled>Box 1</button>
+<button type="button" data-orbit="0deg 32deg" data-x="0" aria-pressed="false" disabled>Box 2</button>
+<button type="button" data-orbit="6deg 32deg" data-x="0.1941" aria-pressed="false" disabled>Box 3</button>
+</div>
+<p class="hint" role="status" id="status">Loading the 3D model…</p>
+</div>
+<noscript><p>Enable JavaScript for the interactive view, or download the GLB to open it locally.</p></noscript>
+<footer>
+<p>Three boxes of Japanese New Year dishes, reconstructed from family photographs.</p>
+<nav class="links" aria-label="Project"><a href="./preview.jpg">Still image</a><a href="https://github.com/yo4e/yamada-osechi-2026">GitHub</a><a href="https://github.com/yo4e/yamada-osechi-2026/blob/main/LICENSE">MIT License</a></nav>
+</footer>
+</main>
+<script>
+const meal = document.querySelector('#meal');
+const stage = document.querySelector('.stage');
+const statusLine = document.querySelector('#status');
+const buttons = [...document.querySelectorAll('[data-orbit]')];
+let selected = buttons[0];
+function markActive(selection) {
+  selected = selection;
+  buttons.forEach(button => button.setAttribute('aria-pressed', String(button === selection)));
+}
+function unavailable() {
+  stage.classList.remove('live');
+  buttons.forEach(button => button.disabled = true);
+  statusLine.textContent = 'Still preview. Download the GLB to explore the model locally.';
+}
+const loadingTimer = setTimeout(() => {
+  if (!meal.loaded) unavailable();
+}, 30000);
+meal.addEventListener('load', () => {
+  clearTimeout(loadingTimer);
+  setView(buttons[0]);
+  meal.jumpCameraToGoal();
+  stage.classList.add('live');
+  buttons.forEach(button => button.disabled = false);
+  statusLine.textContent = 'Drag to rotate · Scroll or pinch to zoom · Right-drag to pan';
+});
+meal.addEventListener('error', unavailable);
+meal.addEventListener('camera-change', event => {
+  if (event.detail.source === 'user-interaction') markActive(null);
+});
+function setView(button) {
+  const aspect = Math.max(1, meal.clientWidth / meal.clientHeight);
+  const isClose = button.dataset.x !== undefined;
+  const isTop = button === buttons[1];
+  const width = isClose ? .249 : isTop ? .66 : .71;
+  const height = isClose ? .250 : isTop ? .236 : .287;
+  const distance = Math.max(height, width / aspect) / (2 * Math.tan(Math.PI / 18));
+  const angles = button.dataset.orbit.split(' ').slice(0, 2).join(' ');
+  meal.cameraTarget = (button.dataset.x || '0') + 'm 0.029m 0m';
+  meal.fieldOfView = '20deg';
+  meal.cameraOrbit = angles + ' ' + distance.toFixed(4) + 'm';
+  markActive(button);
+}
+buttons.forEach(button => button.addEventListener('click', () => setView(button)));
+new ResizeObserver(() => {
+  if (meal.loaded && selected) setView(selected);
+}).observe(meal);
+</script>
+</body>
+</html>
