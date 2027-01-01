@@ -2,7 +2,7 @@
 
 Three black lacquer boxes, opened side by side for the Japanese New Year. This 3D model preserves how the Yamada family arranged the dishes, down to the bamboo picks across the fish cakes and the snow peas laid over the lotus root.
 
-**[Explore in 3D](https://yo4e.github.io/yamada-osechi-2026/)** · **[Download the GLB (14.3 MB)](https://github.com/yo4e/yamada-osechi-2026/raw/refs/heads/main/yamada-osechi-2026.glb)** · [View from above](overhead.jpg)
+**[Explore in 3D](https://yo4e.github.io/yamada-osechi-2026/)** · **[Download the GLB (19.3 MB)](https://github.com/yo4e/yamada-osechi-2026/raw/refs/heads/main/yamada-osechi-2026.glb)** · [View from above](overhead.jpg)
 
 [![An angled render of three open black boxes with gold fans, pink and white fish cakes, rolled egg, and carved vegetables](preview.jpg)](https://yo4e.github.io/yamada-osechi-2026/)
 
@@ -28,21 +28,25 @@ Dish names describe what the food looks like. Some identifications and the numbe
 
 The glTF scene uses meters with Y up. The decorated fronts face positive Z. Each shell is about 19.1 cm square and 5.1 cm tall. The full arrangement spans about 58.0 × 19.1 cm and reaches 6.5 cm at its highest point. **The scale is estimated.** There were no measured dimensions.
 
-The GLB contains 192 meshes, 461,740 triangles, 21 materials and ten embedded JPEG textures. It uses standard glTF features and needs no external decoder. The preview images are renders of this file.
+The GLB contains 264 meshes, 565,198 triangles, 38 materials and 22 embedded JPEG textures. It uses standard glTF features and needs no external decoder. The preview images are renders of this file.
 
 To run the viewer from a local copy of this repository, start `python3 -m http.server 8000 --bind 127.0.0.1` in the repository folder and open [localhost:8000](http://localhost:8000/). The page loads [model-viewer](https://modelviewer.dev/) 4.1.0 from jsDelivr. The GLB itself works offline.
 
 ## How it was reconstructed
 
-Each overhead photograph was aligned to a square tray. An initial set of 30 video frames helped establish the layout and relative heights. A second pass used 30 frames selected for views of the cut edges, overlapping pieces and garnishes. The camera moved along the boxes and dipped toward the front. Feature matches covered too little of the same surface from different directions for a reliable full scan.
+The three overhead photographs were aligned to the square trays. The video follows the boxes and dips toward the front. It shows how the food overlaps, but too little of each surface appears from multiple directions for a complete photogrammetric scan. The model was built by fitting contours, cross sections and heights to those views. The latest pass used 30 additional frame samples, including close views of the roe and fish.
 
-The shells, rounded rims, feet and two compartment inserts were built as geometry. Food outlines were traced in the aligned views, then given rounded edges, shaped profiles and shallow surface relief. Masked areas of the photographs supply the food textures. The glossy black beans use a separate material, and the gold fan pattern was redrawn from the video.
+The shells, rounded rims, feet and two compartment inserts are modeled separately. The gold fans were redrawn from the video. Isolated areas of the photographs supply the food colors and textures. Small-scale surface detail comes from a mix of geometry and normal maps.
 
-In Box 3, the exposed edges in the video suggest slices of lotus root about 9–10 mm thick at the estimated scale. Each slice is a separate mesh with nine through-holes. The visible openings follow the photographs. The covered holes and the lower slice beneath the right-hand piece are estimates. The cut faces and inner walls use separate texture regions. Vertex colors shade the inside of the holes and the lower slice to suggest how little light reaches them.
+### Reading the layers
 
-Other details include six-petal cuts in the carrots, a raised seam and seeds on each snow pea, ties around the kelp rolls and cupped petals on the plum picks. The snow peas and picks can be moved independently of the food beneath them.
+- **Herring roe, Box 2.** Four prominent pieces have distinct curved profiles. At the estimated scale, each is about 15–19 mm thick at its thickest point. The long upper piece tapers toward the right, and a split interrupts the narrow left end of the front piece. Three more pieces support the stack underneath. The hidden pieces are inferred. A fine normal map describes the eggs, with individual raised grains along the exposed ridges.
+- **Candied fish, Box 1.** Each fish has its own curved body, head, fins and forked tail. The two clearest fish in the front row provided the skin patterns. Their modeled bodies are about 4.5 mm thick. The model contains 13 fish in the upper courses and 24 inferred fish below, with 49 modeled sesame seeds. The actual number of fish and seeds is unknown.
+- **Sliced and rolled foods.** The fish cakes have arched cross sections. The rolls have rounded skins and separate cut ends. The roast slices lean against one another. Smaller slices follow the curves and folds of the light braise.
+- **Small dishes, Box 1.** Separate glossy beans nestle together beside the fish cakes. The chestnuts have flat peeled facets, and the kelp rolls have spiral ends and knotted ties. Rows of cuts in the pickled radish open under curls of citrus peel and hollow chili rings. The burdock sticks have cut ends and raised sesame seeds.
+- **Simmered dishes, Box 3.** Each lotus-root slice has nine through-holes and measures about 9–10 mm thick at the estimated scale. The positions of covered holes and the layers beneath the visible slices are inferred. The carrots have six carved petals, and the snow peas have raised seeds. The konnyaku strips twist through slits. The taro has faceted sides, and the shiitake caps have curled rims, gills and two prominent cross cuts.
 
-The back walls, undersides, hidden layers, food thicknesses and parts beneath the garnishes are inferred. The decorative pattern repeats around the boxes. Some pieces overlap, and the textures retain highlights and shadows from the photographs. Expect the closest match from above and from the front. This is a visual reconstruction for reuse in 3D scenes. It has not been prepared for manufacturing or 3D printing.
+The back walls, undersides, hidden portions, exact counts and food thicknesses are estimates. The decorative pattern repeats around the boxes. Some pieces intersect where they are packed together. The textures retain some photographic highlights and shadows. The closest match is from above and from the front. This visual reconstruction is intended for 3D scenes and has not been prepared for manufacturing or 3D printing.
 
 ## License and source material
 
